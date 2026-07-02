@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Egbo Chukwuebuka Daniel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">ECD</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="planner.html">Planner</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-title">
+    <div class="container">
+        <h1>My Projects</h1>
+        <p>
+            Below are some cybersecurity and web development projects that
+            demonstrate my technical knowledge and practical experience.
+        </p>
+    </div>
+</section>
+
+<section class="projects">
+    <div class="container">
+
+        <!-- ================= PROJECT 1 ================= -->
+        <div class="project-card">
+            <img src="images/project1-1.jpeg" alt="Kali Linux Hardening">
+            <div class="project-content">
+                <h2>Kali Linux Hardening & Audit Lab</h2>
+                <p>
+                    Assessed and hardened a Kali Linux system using the Lynis security
+                    auditing tool. Applied CIS Benchmark recommendations to improve
+                    security configurations and reduce system vulnerabilities.
+                </p>
+                <div class="project-tags">
+                    <span>Kali Linux</span>
+                    <span>Lynis</span>
+                    <span>Linux CLI</span>
+                </div>
+                <a href="#" class="btn view-project-btn" data-project="project1">
+                    View Project
+                </a>
+            </div>
+        </div>
+
+        <!-- ================= PROJECT 2 ================= -->
+        <div class="project-card">
+            <img src="images/project2-1.jpeg" alt="Windows Server Investigation">
+            <div class="project-content">
+                <h2>Windows Server Process Investigation</h2>
+                <p>
+                    Investigated suspicious processes using Task Manager, Resource
+                    Monitor and PowerShell to understand endpoint behaviour and
+                    strengthen threat detection skills.
+                </p>
+                <div class="project-tags">
+                    <span>Windows Server</span>
+                    <span>PowerShell</span>
+                    <span>Resource Monitor</span>
+                </div>
+                <a href="#" class="btn view-project-btn" data-project="project2">
+                    View Project
+                </a>
+            </div>
+        </div>
+
+        <!-- ================= PROJECT 3 ================= -->
+        <div class="project-card">
+            <!-- Updated to use images/profile.jpeg as requested -->
+            <img src="images/profile.jpeg" alt="Personal Portfolio Website">
+            <div class="project-content">
+                <h2>Personal Portfolio Website</h2>
+                <p>
+                    Designed and developed a responsive personal portfolio website
+                    using HTML, CSS and JavaScript to showcase my academic profile,
+                    technical skills and cybersecurity projects.
+                </p>
+                <div class="project-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                </div>
+                <div class="project-actions">
+                    <a href="index.html" class="btn">Visit Website</a>
+                    <a href="#" class="btn btn-secondary view-project-btn" data-project="project3">View Details</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ==========================================
+     HIDDEN DETAILED CONTENT FOR PROJECTS
+========================================== -->
+
+<!-- Project 1 Details -->
+<div id="details-project1" style="display: none;">
+    <h2>Kali Linux Hardening & Audit Lab Using Lynis</h2>
+    
+    <h3>Project Overview</h3>
+    <p>This project focused on assessing and hardening a Kali Linux system using the Lynis security auditing tool. The primary objective was to identify security weaknesses, evaluate system configurations, and implement remediation measures to improve the overall security posture of the operating system.</p>
+    
+    <h3>Objective</h3>
+    <p>To assess and harden a Kali Linux environment by conducting a comprehensive security audit with Lynis, identifying vulnerabilities and misconfigurations, and applying recommended security controls based on industry best practices.</p>
+    
+    <h3>Methodology</h3>
+    <p>The project used the Center for Internet Security (CIS) Benchmarks as the foundation for system hardening. CIS Benchmarks are globally recognized security configuration standards developed by cybersecurity experts and industry professionals. These benchmarks provide detailed recommendations for securing operating systems, applications, cloud platforms, and network devices.</p>
+    
+    <h3>Key Areas Assessed</h3>
+    <ul>
+        <li>Authentication and Access Control</li>
+        <li>Network Configuration and Security</li>
+        <li>Logging and Auditing</li>
+        <li>File System Permissions</li>
+        <li>Service Management</li>
+        <li>System Updates and Patch Management</li>
+        <li>User Account Security</li>
+    </ul>
+    
+    <h3>Tools Used</h3>
+    <ul>
+        <li>Kali Linux</li>
+        <li>Lynis Security Auditing Tool</li>
+        <li>Linux Command Line Interface (CLI)</li>
+    </ul>
+
+    <h3>Project Images</h3>
+    <div class="modal-image-gallery">
+        <img src="images/project1-1.jpeg" alt="Kali Linux Hardening Setup">
+        <img src="images/project1-2.jpeg" alt="Kali Linux Audit Report">
+    </div>
+</div>
+
+<!-- Project 2 Details -->
+<div id="details-project2" style="display: none;">
+    <h2>Investigating Suspicious Processes Using Task Manager and Resource Monitor on Windows Server 2019</h2>
+    
+    <h3>Project Overview</h3>
+    <p>This project focused on analyzing running processes, system resource utilization, and potentially suspicious activities using built-in Windows monitoring tools. The objective was to develop a foundational understanding of Endpoint Detection and Response (EDR) concepts by observing system behavior without relying on commercial security solutions.</p>
+    
+    <h3>Objective</h3>
+    <p>To investigate running processes, monitor system resources, identify unusual behavior, and understand how endpoint activities can indicate potential security threats using native Windows tools.</p>
+    
+    <h3>Platform & Environment</h3>
+    <ul>
+        <li><strong>Platform:</strong> Windows Server 2019 (Virtual Machine)</li>
+        <li><strong>Environment:</strong> No EDR solution installed (baseline system observation and analysis)</li>
+    </ul>
+
+    <h3>Tools Used</h3>
+    <ul>
+        <li>Task Manager</li>
+        <li>Resource Monitor</li>
+        <li>Command Prompt & PowerShell</li>
+        <li>VMware Workstation / VirtualBox</li>
+    </ul>
+
+    <h3>Introduction</h3>
+    <p>Endpoint Detection and Response (EDR) is a critical component of modern cybersecurity, providing visibility into endpoint activities, threat detection, and incident response capabilities. Before working with advanced EDR platforms, security analysts must understand how operating systems behave under normal and abnormal conditions. This project demonstrates how built-in Windows tools can be used to identify suspicious processes, monitor resource consumption, and establish a baseline for endpoint security monitoring.</p>
+
+    <h3>Key Activities Performed</h3>
+    <ul>
+        <li>Examined active processes using Task Manager.</li>
+        <li>Monitored CPU, memory, disk, and network utilization.</li>
+        <li>Investigated high-resource-consuming processes.</li>
+        <li>Identified parent-child process relationships.</li>
+        <li>Used Resource Monitor to analyze system performance and network activity.</li>
+        <li>Leveraged Command Prompt and PowerShell to gather additional process information.</li>
+        <li>Documented observations and compared them with common indicators of suspicious behavior.</li>
+    </ul>
+
+    <h3>Key Areas Assessed</h3>
+    <ul>
+        <li>Process Activity Monitoring</li>
+        <li>CPU and Memory Utilization</li>
+        <li>Disk and Network Activity</li>
+        <li>Service and Background Process Analysis</li>
+        <li>User Session Monitoring</li>
+        <li>Suspicious Process Identification</li>
+    </ul>
+
+    <h3>Findings</h3>
+    <p>The analysis provided valuable insight into how legitimate Windows processes operate and how unusual behavior can be detected through system monitoring. Understanding process behavior, resource consumption patterns, and network activity helps security analysts recognize potential indicators of compromise and strengthens foundational EDR investigation skills.</p>
+
+    <h3>Skills Demonstrated</h3>
+    <ul>
+        <li>Endpoint Monitoring</li>
+        <li>Windows System Analysis</li>
+        <li>Threat Detection Fundamentals</li>
+        <li>Process Investigation</li>
+        <li>Resource Utilization Analysis</li>
+        <li>Security Event Observation</li>
+    </ul>
+
+    <h3>Project Images</h3>
+    <div class="modal-image-gallery">
+        <img src="images/project2-1.jpeg" alt="Task Manager Processes">
+        <img src="images/project2-2.jpeg" alt="Resource Monitor Analysis">
+        <img src="images/project2-3.jpeg" alt="PowerShell Verification">
+    </div>
+</div>
+
+<!-- Project 3 Details -->
+<div id="details-project3" style="display: none;">
+    <h2>Personal Portfolio Website</h2>
+    
+    <h3>Project Description</h3>
+    <p>This project involved designing and developing a responsive personal portfolio website using HTML, CSS, and JavaScript. The website includes a homepage, an About Me section, a Projects page, and an interactive Academic Planner.</p>
+    
+    <h3>Technologies Used</h3>
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h3>Project Images</h3>
+    <div class="modal-image-gallery">
+        <img src="images/profile.jpeg" alt="Personal Portfolio Website">
+    </div>
+</div>
+
+
+<!-- ==========================================
+     MODAL POPUP WINDOW
+========================================== -->
+<div id="project-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div id="modal-body">
+            <!-- Content will be inserted dynamically -->
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Egbo Chukwuebuka Daniel. All Rights Reserved.</p>
+</footer>
+
+<script>
+    const modal = document.getElementById("project-modal");
+    const modalBody = document.getElementById("modal-body");
+    const closeBtn = document.querySelector(".close-btn");
+    const viewButtons = document.querySelectorAll(".view-project-btn");
+
+    viewButtons.forEach(button => {
+        button.addEventListener("click", function(e) {
+            e.preventDefault();
+            const projectId = this.getAttribute("data-project");
+            const projectContentDiv = document.getElementById("details-" + projectId);
+            
+            if (projectContentDiv) {
+                modalBody.innerHTML = projectContentDiv.innerHTML;
+                modal.style.display = "block";
+                document.body.style.overflow = "hidden";
+            }
+        });
+    });
+
+    closeBtn.addEventListener("click", () => {
+        modal.style.display = "none";
+        document.body.style.overflow = "auto";
+    });
+
+    window.addEventListener("click", (e) => {
+        if (e.target === modal) {
+            modal.style.display = "none";
+            document.body.style.overflow = "auto";
+        }
+    });
+</script>
+
+</body>
+</html>

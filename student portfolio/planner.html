@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study Planner | Egbo Chukwuebuka Daniel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">ECD</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="planner.html" class="active">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Planner -->
+
+    <section class="planner">
+
+        <div class="container">
+
+            <h1>Daily Study Planner</h1>
+
+            <p class="planner-text">
+                Organize your daily learning schedule by adding study tasks and their planned time.
+            </p>
+
+            <div class="planner-box">
+
+                <div class="form-group">
+
+                    <label>Study Task</label>
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Example: Read Cybersecurity Notes">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Time</label>
+
+                    <input
+                        type="time"
+                        id="timeInput">
+
+                </div>
+
+                <button id="addTaskBtn">
+                    Add Task
+                </button>
+
+            </div>
+
+
+            <div class="task-list">
+
+                <h2>Today's Tasks</h2>
+
+                <ul id="taskList">
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            &copy; 2026 Egbo Chukwuebuka Daniel. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
